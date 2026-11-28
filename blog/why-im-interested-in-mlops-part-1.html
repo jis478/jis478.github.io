@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reflections on moving beyond model accuracy, the gap between building and deploying ML models, and why MLOps matters.">
+  <title>Why I’m Interested in MLOps (Part 1) — Mark Kim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">Mark<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#awards">Patents</a>
+        <a href="../blog.html" class="active">Blog</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="post-hero">
+      <a href="../blog.html" class="post-back">← Back to Blog</a>
+
+      <h1 class="post-title">Why I’m Interested in MLOps (Part 1)</h1>
+
+      <div class="post-meta">
+        <span class="post-date">By Mark Kim</span>
+        <span class="post-reading-time">5 min read</span>
+        <div class="post-tags">
+          <span class="tag">MLOps</span>
+          <span class="tag">Data Science</span>
+          <span class="tag">Machine Learning</span>
+        </div>
+      </div>
+    </div>
+
+    <article class="post-content" aria-label="Why I’m Interested in MLOps (Part 1)">
+
+      <p>I started paying a lot more attention to MLOps last year. To explain why, I have to go back to my previous job, where I spent a few years as a data scientist and most of my time building ML models.</p>
+
+      <p>Back then, nobody I worked with used the term MLOps. A lot of what we’d now call MLOps, from building data pipelines to deploying models, fell to the data engineers. Their background was mostly in PL/SQL, and their day-to-day work involved ETL jobs, data marts, and the pipelines that fed them. On the data science side, we’d pull the data, work through the business logic, and build statistical or machine learning models. (Those were the glory days when you could put together a half-decent model and people would go, “Wow, you built that?” I suspect a few of us let it go to our heads.)</p>
+
+      <p>Which left a fairly obvious question. Once we’d built the model, who actually deployed it?</p>
+
+      <p>We usually worked that out as we went. A data engineer might write the deployment scripts, while a data scientist decided how often the model should run and how to roll it out. Nobody formally drew that line, and after a while it got pretty blurry anyway. On one telecom project, for instance, the client had built an enormous Hadoop cluster with its own deployment infrastructure. I ended up writing the queries to deploy our models on it myself. Companies with the resources would piece together an in-house system from open-source tools. Others made do with whatever batch scheduling tool they had.</p>
+
+      <p>I think we got away with that because everyone knew which number was going into the slide deck for senior management. It was model accuracy. If a data scientist spotted something interesting in the data, built a model around it, and got a nice bump in accuracy, everyone was happy. I can remember plenty of conversations about those results. I can’t remember many about how smoothly the model made it into production. We more or less assumed that part would happen.</p>
+
+      <p>What got me thinking differently was watching who was building good models. Over the past two or three years, I’ve worked with quite a few sharp new hires who could turn out excellent models. Some had bachelor’s degrees in entirely different fields. They picked things up quickly, tried things out, and got good results.</p>
+
+      <p>My reading of this is that we’ve figured out repeatable ways to solve quite a few real-world problems with ML and deep learning. At the same time, anyone who’s tried to take a state-of-the-art paper from a top conference and make it work on their company’s data knows how big a gap that can be. On a lot of projects, the more interesting question, even if all you care about is accuracy, is how to adapt an existing model to the problem in front of you. That takes analytical ability and a feel for the data, both of which people develop through all sorts of routes. Look through the backgrounds of Kaggle Grandmasters and you’ll find plenty of practitioners who got there by working with a wide range of datasets.</p>
+
+      <p>That brings me back to MLOps. If it’s getting easier to build a good model, and we all have access to roughly the same libraries and techniques, the question I find myself asking is, how do we use them to solve more business problems, for more customers, without having to repeat quite so much of the work?</p>
+
+      <p>I think that goes a long way towards explaining the interest in MLOps. Enough teams have run into this problem that there’s real demand for frameworks that help them deal with it. You can see it in the sheer number of MLOps startups and frameworks appearing, but also in the services AWS rolls out every year, in PyTorch adding higher-level APIs and better support for production, and in Hugging Face launching Spaces and acquiring Gradio.</p>
+
+      <p>I also think this is pulling ML work in two directions. One path combines MLOps, existing model libraries, and enough domain knowledge to put them to good use. I see that becoming a bigger part of the job for data science and ML teams at large companies, where there’s a lot to gain from doing the work more efficiently. The other path draws on deep research expertise to build something that’s genuinely hard for others to reproduce. I see that in specialist research groups and in startups looking to give themselves a technical edge.</p>
+
+      <p>The position I’d worry about being in is somewhere in the middle. If I’m reasonably good at building models but don’t have much depth on the research side or much experience getting them into people’s hands, I think it’ll get harder to find where I fit. Maybe that’s a bit pessimistic. Either way, it’s been on my mind as I decide what to study.</p>
+
+      <p>The slightly frustrating part is that just as MLOps has started getting interesting to me, I’ve stepped away from data science for a while to work in computer vision R&amp;D. That doesn’t give me many chances to try these tools in my day job. So I’ve been doing what I can on the side, building little projects with frameworks like Metaflow, reading Chip Huyen’s blog, and watching talks on YouTube.</p>
+
+      <p>I’m pretty sure I’ll find myself deploying models again at some point in my career. When that happens, I’d like to have a better answer to “So how are we going to deploy this?” than I did the first time around.</p>
+
+    </article>
+
+    <div class="post-footer">
+      <a href="../blog.html" class="post-back">← Back to Blog</a>
+      <a href="../index.html#contact" class="btn btn-ghost" style="font-size: 0.85rem; padding: 0.5rem 1rem;">Get in touch</a>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-brand">Mark Kim</span>
+      <span class="footer-copy">© Mark Kim</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Blog</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 20));
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+  </script>
+</body>
+</html>
