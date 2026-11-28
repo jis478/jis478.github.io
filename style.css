@@ -1634,3 +1634,20 @@ body {
   }
   .hero-blog-card .project-card-body { padding: 1.5rem; }
 }
+
+/* Blog navigation and homepage writing */
+.blog-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.blog-section-heading .section-title { margin-bottom: 0; }
+.home-blog-posts { margin-top: 1.25rem; }
+.blog-list.container { padding: 56px 1.5rem 80px; }
+.blog-post-item:focus-visible, .view-all-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+}
